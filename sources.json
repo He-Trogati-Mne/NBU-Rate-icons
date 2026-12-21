@@ -1,0 +1,2134 @@
+{
+  "revisions": {
+    "NBU-Rate": "7bdce3b21cde476ca57cd89931466e4e676279de",
+    "nbu-rate-data": "1c5ba3dc67f9f29e684f9f4577428fe3eb630390",
+    "NBU-Rate-icons": "c0dfd1482ed3b0b36f35fa1a18ca215271d3a92e"
+  },
+  "changes": {
+    "site/bank/mono.jpg": "JPEG, уточнено розширення без перекодування",
+    "site/bank/sense.jpg": "JPEG, уточнено розширення без перекодування",
+    "site/crypto-stocks/binance.svg": "Додано viewBox для масштабування",
+    "site/crypto-stocks/investing.svg": "Додано viewBox для масштабування",
+    "site/crypto-stocks/trading212.svg": "Додано viewBox для масштабування",
+    "site/crypto-stocks/whitebit.svg": "Додано viewBox для масштабування",
+    "site/stock-logos/AAPL.svg": "Додано viewBox для масштабування",
+    "site/svg/XAU-XAG-XPT-XPD.svg": "Додано viewBox для масштабування"
+  },
+  "sources": {
+    "extension/settings-logo.png": [
+      "nbu-rate-extension/settings-logo.png"
+    ],
+    "extension/svg/chrome.svg": [
+      "nbu-rate-extension/svg/chrome.svg"
+    ],
+    "extension/svg/edge.svg": [
+      "nbu-rate-extension/svg/edge.svg"
+    ],
+    "extension/svg/firefox.svg": [
+      "nbu-rate-extension/svg/firefox.svg"
+    ],
+    "extension/svg/github.svg": [
+      "nbu-rate-extension/svg/github.svg"
+    ],
+    "readme/edge-white.svg": [
+      "README.md"
+    ],
+    "readme/opera.svg": [
+      "README.md",
+      "https://upload.wikimedia.org/wikipedia/commons/4/49/Opera_2015_icon.svg"
+    ],
+    "site/bank/a-bank.png": [
+      "docs/bank/a-bank.png"
+    ],
+    "site/bank/accord.png": [
+      "docs/bank/accord.png"
+    ],
+    "site/bank/agroprosperis.png": [
+      "docs/bank/agroprosperis.png"
+    ],
+    "site/bank/alliance.png": [
+      "docs/bank/alliance.png"
+    ],
+    "site/bank/altbank.png": [
+      "docs/bank/altbank.png"
+    ],
+    "site/bank/asvio.png": [
+      "docs/bank/asvio.png"
+    ],
+    "site/bank/avangard.png": [
+      "docs/bank/avangard.png"
+    ],
+    "site/bank/bank34.png": [
+      "docs/bank/bank34.png"
+    ],
+    "site/bank/bizbank.png": [
+      "docs/bank/bizbank.png"
+    ],
+    "site/bank/bta.png": [
+      "docs/bank/bta.png"
+    ],
+    "site/bank/citibank.png": [
+      "docs/bank/citibank.png"
+    ],
+    "site/bank/clearing.png": [
+      "docs/bank/clearing.png"
+    ],
+    "site/bank/credit-agricole.png": [
+      "docs/bank/credit-agricole.png"
+    ],
+    "site/bank/credit-dnipro.png": [
+      "docs/bank/credit-dnipro.png"
+    ],
+    "site/bank/creditwest.png": [
+      "docs/bank/creditwest.png"
+    ],
+    "site/bank/deutsche.png": [
+      "docs/bank/deutsche.png"
+    ],
+    "site/bank/europrom.png": [
+      "docs/bank/europrom.png"
+    ],
+    "site/bank/family.png": [
+      "docs/bank/family.png"
+    ],
+    "site/bank/globus.png": [
+      "docs/bank/globus.png"
+    ],
+    "site/bank/grant.png": [
+      "docs/bank/grant.png"
+    ],
+    "site/bank/idea.png": [
+      "docs/bank/idea.png"
+    ],
+    "site/bank/industrial.png": [
+      "docs/bank/industrial.png"
+    ],
+    "site/bank/ing.png": [
+      "docs/bank/ing.png"
+    ],
+    "site/bank/komin.png": [
+      "docs/bank/komin.png"
+    ],
+    "site/bank/kredo.png": [
+      "docs/bank/kredo.png"
+    ],
+    "site/bank/krystal.png": [
+      "docs/bank/krystal.png"
+    ],
+    "site/bank/lviv.png": [
+      "docs/bank/lviv.png"
+    ],
+    "site/bank/metabank.png": [
+      "docs/bank/metabank.png"
+    ],
+    "site/bank/mib.png": [
+      "docs/bank/mib.png"
+    ],
+    "site/bank/mono.jpg": [
+      "docs/bank/mono.png"
+    ],
+    "site/bank/mtb.png": [
+      "docs/bank/mtb.png"
+    ],
+    "site/bank/nexent.png": [
+      "docs/bank/nexent.png"
+    ],
+    "site/bank/oksi.png": [
+      "docs/bank/oksi.png"
+    ],
+    "site/bank/optimized/a-bank-light.png": [
+      "docs/bank/optimized/a-bank-light.png"
+    ],
+    "site/bank/optimized/accord-light.png": [
+      "docs/bank/optimized/accord-light.png"
+    ],
+    "site/bank/optimized/agroprosperis-dark.png": [
+      "docs/bank/optimized/agroprosperis-dark.png"
+    ],
+    "site/bank/optimized/agroprosperis-light.png": [
+      "docs/bank/optimized/agroprosperis-light.png"
+    ],
+    "site/bank/optimized/alliance-dark.png": [
+      "docs/bank/optimized/alliance-dark.png"
+    ],
+    "site/bank/optimized/alliance-light.png": [
+      "docs/bank/optimized/alliance-light.png"
+    ],
+    "site/bank/optimized/altbank-dark.png": [
+      "docs/bank/optimized/altbank-dark.png"
+    ],
+    "site/bank/optimized/altbank-light.png": [
+      "docs/bank/optimized/altbank-light.png"
+    ],
+    "site/bank/optimized/asvio-dark.png": [
+      "docs/bank/optimized/asvio-dark.png"
+    ],
+    "site/bank/optimized/asvio-light.png": [
+      "docs/bank/optimized/asvio-light.png"
+    ],
+    "site/bank/optimized/avangard-light.png": [
+      "docs/bank/optimized/avangard-light.png"
+    ],
+    "site/bank/optimized/bank34-dark.png": [
+      "docs/bank/optimized/bank34-dark.png"
+    ],
+    "site/bank/optimized/bank34-light.png": [
+      "docs/bank/optimized/bank34-light.png"
+    ],
+    "site/bank/optimized/bizbank-dark.png": [
+      "docs/bank/optimized/bizbank-dark.png"
+    ],
+    "site/bank/optimized/bizbank-light.png": [
+      "docs/bank/optimized/bizbank-light.png"
+    ],
+    "site/bank/optimized/clearing-dark.png": [
+      "docs/bank/optimized/clearing-dark.png"
+    ],
+    "site/bank/optimized/clearing-light.png": [
+      "docs/bank/optimized/clearing-light.png"
+    ],
+    "site/bank/optimized/credit-agricole-dark.png": [
+      "docs/bank/optimized/credit-agricole-dark.png"
+    ],
+    "site/bank/optimized/credit-agricole-light.png": [
+      "docs/bank/optimized/credit-agricole-light.png"
+    ],
+    "site/bank/optimized/credit-dnipro-dark.png": [
+      "docs/bank/optimized/credit-dnipro-dark.png"
+    ],
+    "site/bank/optimized/credit-dnipro-light.png": [
+      "docs/bank/optimized/credit-dnipro-light.png"
+    ],
+    "site/bank/optimized/family-dark.png": [
+      "docs/bank/optimized/family-dark.png"
+    ],
+    "site/bank/optimized/family-light.png": [
+      "docs/bank/optimized/family-light.png"
+    ],
+    "site/bank/optimized/globus-dark.png": [
+      "docs/bank/optimized/globus-dark.png"
+    ],
+    "site/bank/optimized/globus-light.png": [
+      "docs/bank/optimized/globus-light.png"
+    ],
+    "site/bank/optimized/grant-dark.png": [
+      "docs/bank/optimized/grant-dark.png"
+    ],
+    "site/bank/optimized/grant-light.png": [
+      "docs/bank/optimized/grant-light.png"
+    ],
+    "site/bank/optimized/idea-light.png": [
+      "docs/bank/optimized/idea-light.png"
+    ],
+    "site/bank/optimized/industrial-light.png": [
+      "docs/bank/optimized/industrial-light.png"
+    ],
+    "site/bank/optimized/komin-dark.png": [
+      "docs/bank/optimized/komin-dark.png"
+    ],
+    "site/bank/optimized/komin-light.png": [
+      "docs/bank/optimized/komin-light.png"
+    ],
+    "site/bank/optimized/kredo-dark.png": [
+      "docs/bank/optimized/kredo-dark.png"
+    ],
+    "site/bank/optimized/kredo-light.png": [
+      "docs/bank/optimized/kredo-light.png"
+    ],
+    "site/bank/optimized/krystal-dark.png": [
+      "docs/bank/optimized/krystal-dark.png"
+    ],
+    "site/bank/optimized/krystal-light.png": [
+      "docs/bank/optimized/krystal-light.png"
+    ],
+    "site/bank/optimized/lviv-dark.png": [
+      "docs/bank/optimized/lviv-dark.png"
+    ],
+    "site/bank/optimized/lviv-light.png": [
+      "docs/bank/optimized/lviv-light.png"
+    ],
+    "site/bank/optimized/metabank-dark.png": [
+      "docs/bank/optimized/metabank-dark.png"
+    ],
+    "site/bank/optimized/metabank-light.png": [
+      "docs/bank/optimized/metabank-light.png"
+    ],
+    "site/bank/optimized/mib-dark.png": [
+      "docs/bank/optimized/mib-dark.png"
+    ],
+    "site/bank/optimized/mib-light.png": [
+      "docs/bank/optimized/mib-light.png"
+    ],
+    "site/bank/optimized/mono-light.png": [
+      "docs/bank/optimized/mono-light.png"
+    ],
+    "site/bank/optimized/mtb-light.png": [
+      "docs/bank/optimized/mtb-light.png"
+    ],
+    "site/bank/optimized/oksi-dark.png": [
+      "docs/bank/optimized/oksi-dark.png"
+    ],
+    "site/bank/optimized/oksi-light.png": [
+      "docs/bank/optimized/oksi-light.png"
+    ],
+    "site/bank/optimized/oschad-light.png": [
+      "docs/bank/optimized/oschad-light.png"
+    ],
+    "site/bank/optimized/otp-dark.png": [
+      "docs/bank/optimized/otp-dark.png"
+    ],
+    "site/bank/optimized/otp-light.png": [
+      "docs/bank/optimized/otp-light.png"
+    ],
+    "site/bank/optimized/pinbank-dark.png": [
+      "docs/bank/optimized/pinbank-dark.png"
+    ],
+    "site/bank/optimized/pinbank-light.png": [
+      "docs/bank/optimized/pinbank-light.png"
+    ],
+    "site/bank/optimized/piraeus-light.png": [
+      "docs/bank/optimized/piraeus-light.png"
+    ],
+    "site/bank/optimized/pivdenny-dark.png": [
+      "docs/bank/optimized/pivdenny-dark.png"
+    ],
+    "site/bank/optimized/pivdenny-light.png": [
+      "docs/bank/optimized/pivdenny-light.png"
+    ],
+    "site/bank/optimized/polikom-dark.png": [
+      "docs/bank/optimized/polikom-dark.png"
+    ],
+    "site/bank/optimized/polikom-light.png": [
+      "docs/bank/optimized/polikom-light.png"
+    ],
+    "site/bank/optimized/poltava-dark.png": [
+      "docs/bank/optimized/poltava-dark.png"
+    ],
+    "site/bank/optimized/poltava-light.png": [
+      "docs/bank/optimized/poltava-light.png"
+    ],
+    "site/bank/optimized/pravex-light.png": [
+      "docs/bank/optimized/pravex-light.png"
+    ],
+    "site/bank/optimized/privat-light.png": [
+      "docs/bank/optimized/privat-light.png"
+    ],
+    "site/bank/optimized/procredit-light.png": [
+      "docs/bank/optimized/procredit-light.png"
+    ],
+    "site/bank/optimized/pumb-light.png": [
+      "docs/bank/optimized/pumb-light.png"
+    ],
+    "site/bank/optimized/radabank-dark.png": [
+      "docs/bank/optimized/radabank-dark.png"
+    ],
+    "site/bank/optimized/radabank-light.png": [
+      "docs/bank/optimized/radabank-light.png"
+    ],
+    "site/bank/optimized/raif-light.png": [
+      "docs/bank/optimized/raif-light.png"
+    ],
+    "site/bank/optimized/sense-light.png": [
+      "docs/bank/optimized/sense-light.png"
+    ],
+    "site/bank/optimized/sky-light.png": [
+      "docs/bank/optimized/sky-light.png"
+    ],
+    "site/bank/optimized/tas-light.png": [
+      "docs/bank/optimized/tas-light.png"
+    ],
+    "site/bank/optimized/trust-capital-dark.png": [
+      "docs/bank/optimized/trust-capital-dark.png"
+    ],
+    "site/bank/optimized/trust-capital-light.png": [
+      "docs/bank/optimized/trust-capital-light.png"
+    ],
+    "site/bank/optimized/ukrcapital-light.png": [
+      "docs/bank/optimized/ukrcapital-light.png"
+    ],
+    "site/bank/optimized/ukrexim-dark.png": [
+      "docs/bank/optimized/ukrexim-dark.png"
+    ],
+    "site/bank/optimized/ukrexim-light.png": [
+      "docs/bank/optimized/ukrexim-light.png"
+    ],
+    "site/bank/optimized/ukrgas-dark.png": [
+      "docs/bank/optimized/ukrgas-dark.png"
+    ],
+    "site/bank/optimized/ukrgas-light.png": [
+      "docs/bank/optimized/ukrgas-light.png"
+    ],
+    "site/bank/optimized/ukrsib-dark.png": [
+      "docs/bank/optimized/ukrsib-dark.png"
+    ],
+    "site/bank/optimized/ukrsib-light.png": [
+      "docs/bank/optimized/ukrsib-light.png"
+    ],
+    "site/bank/optimized/unex-light.png": [
+      "docs/bank/optimized/unex-light.png"
+    ],
+    "site/bank/optimized/universal-light.png": [
+      "docs/bank/optimized/universal-light.png"
+    ],
+    "site/bank/optimized/vostok-dark.png": [
+      "docs/bank/optimized/vostok-dark.png"
+    ],
+    "site/bank/optimized/vostok-light.png": [
+      "docs/bank/optimized/vostok-light.png"
+    ],
+    "site/bank/oschad.png": [
+      "docs/bank/oschad.png"
+    ],
+    "site/bank/otp.png": [
+      "docs/bank/otp.png"
+    ],
+    "site/bank/pinbank.png": [
+      "docs/bank/pinbank.png"
+    ],
+    "site/bank/piraeus.png": [
+      "docs/bank/piraeus.png"
+    ],
+    "site/bank/pivdenny.png": [
+      "docs/bank/pivdenny.png"
+    ],
+    "site/bank/polikom.png": [
+      "docs/bank/polikom.png"
+    ],
+    "site/bank/poltava.png": [
+      "docs/bank/poltava.png"
+    ],
+    "site/bank/pravex.png": [
+      "docs/bank/pravex.png"
+    ],
+    "site/bank/privat.png": [
+      "docs/bank/privat.png"
+    ],
+    "site/bank/procredit.png": [
+      "docs/bank/procredit.png"
+    ],
+    "site/bank/pumb.png": [
+      "docs/bank/pumb.png"
+    ],
+    "site/bank/radabank.png": [
+      "docs/bank/radabank.png"
+    ],
+    "site/bank/raif.png": [
+      "docs/bank/raif.png"
+    ],
+    "site/bank/seb.png": [
+      "docs/bank/seb.png"
+    ],
+    "site/bank/sense.jpg": [
+      "docs/bank/sense.png"
+    ],
+    "site/bank/sky.png": [
+      "docs/bank/sky.png"
+    ],
+    "site/bank/tas.png": [
+      "docs/bank/tas.png"
+    ],
+    "site/bank/trust-capital.png": [
+      "docs/bank/trust-capital.png"
+    ],
+    "site/bank/ubrr.png": [
+      "docs/bank/ubrr.png"
+    ],
+    "site/bank/ukrcapital.png": [
+      "docs/bank/ukrcapital.png"
+    ],
+    "site/bank/ukrexim.png": [
+      "docs/bank/ukrexim.png"
+    ],
+    "site/bank/ukrgas.png": [
+      "docs/bank/ukrgas.png"
+    ],
+    "site/bank/ukrsib.png": [
+      "docs/bank/ukrsib.png"
+    ],
+    "site/bank/unex.png": [
+      "docs/bank/unex.png"
+    ],
+    "site/bank/universal.png": [
+      "docs/bank/universal.png"
+    ],
+    "site/bank/ute.png": [
+      "docs/bank/ute.png"
+    ],
+    "site/bank/vostok.png": [
+      "docs/bank/vostok.png"
+    ],
+    "site/browser-logos/chrome.webp": [
+      "docs/browser-logos/chrome.webp"
+    ],
+    "site/browser-logos/edge.webp": [
+      "docs/browser-logos/edge.webp"
+    ],
+    "site/browser-logos/firefox.webp": [
+      "docs/browser-logos/firefox.webp"
+    ],
+    "site/color-fvcn/blue.ico": [
+      "docs/color-fvcn/blue.ico",
+      "docs/extension-preview/color-fvcn/blue.ico",
+      "nbu-rate-extension/color-fvcn/blue.ico"
+    ],
+    "site/color-fvcn/blue128.png": [
+      "docs/color-fvcn/blue128.png",
+      "docs/developer/icon-2.png",
+      "docs/extension-preview/color-fvcn/blue128.png",
+      "nbu-rate-extension/color-fvcn/blue128.png"
+    ],
+    "site/color-fvcn/blue16.png": [
+      "docs/color-fvcn/blue16.png",
+      "docs/extension-preview/color-fvcn/blue16.png",
+      "nbu-rate-extension/color-fvcn/blue16.png"
+    ],
+    "site/color-fvcn/blue192.png": [
+      "docs/color-fvcn/blue192.png"
+    ],
+    "site/color-fvcn/blue32.png": [
+      "docs/color-fvcn/blue32.png",
+      "docs/extension-preview/color-fvcn/blue32.png",
+      "nbu-rate-extension/color-fvcn/blue32.png"
+    ],
+    "site/color-fvcn/brown.ico": [
+      "docs/color-fvcn/brown.ico",
+      "docs/extension-preview/color-fvcn/brown.ico",
+      "nbu-rate-extension/color-fvcn/brown.ico"
+    ],
+    "site/color-fvcn/brown128.png": [
+      "docs/color-fvcn/brown128.png",
+      "docs/developer/icon-5.png",
+      "docs/extension-preview/color-fvcn/brown128.png",
+      "nbu-rate-extension/color-fvcn/brown128.png"
+    ],
+    "site/color-fvcn/brown16.png": [
+      "docs/color-fvcn/brown16.png",
+      "docs/extension-preview/color-fvcn/brown16.png",
+      "nbu-rate-extension/color-fvcn/brown16.png"
+    ],
+    "site/color-fvcn/brown192.png": [
+      "docs/color-fvcn/brown192.png"
+    ],
+    "site/color-fvcn/brown32.png": [
+      "docs/color-fvcn/brown32.png",
+      "docs/extension-preview/color-fvcn/brown32.png",
+      "nbu-rate-extension/color-fvcn/brown32.png"
+    ],
+    "site/color-fvcn/green.ico": [
+      "docs/color-fvcn/green.ico",
+      "docs/extension-preview/color-fvcn/green.ico",
+      "nbu-rate-extension/color-fvcn/green.ico"
+    ],
+    "site/color-fvcn/green128.png": [
+      "docs/color-fvcn/green128.png",
+      "docs/developer/icon-6.png",
+      "docs/extension-preview/color-fvcn/green128.png",
+      "nbu-rate-extension/color-fvcn/green128.png"
+    ],
+    "site/color-fvcn/green16.png": [
+      "docs/color-fvcn/green16.png",
+      "docs/extension-preview/color-fvcn/green16.png",
+      "nbu-rate-extension/color-fvcn/green16.png"
+    ],
+    "site/color-fvcn/green192.png": [
+      "docs/color-fvcn/green192.png"
+    ],
+    "site/color-fvcn/green32.png": [
+      "docs/color-fvcn/green32.png",
+      "docs/extension-preview/color-fvcn/green32.png",
+      "nbu-rate-extension/color-fvcn/green32.png"
+    ],
+    "site/color-fvcn/lightblue.ico": [
+      "docs/color-fvcn/lightblue.ico",
+      "docs/extension-preview/color-fvcn/lightblue.ico",
+      "nbu-rate-extension/color-fvcn/lightblue.ico"
+    ],
+    "site/color-fvcn/lightblue128.png": [
+      "docs/color-fvcn/lightblue128.png",
+      "docs/developer/icon-3.png",
+      "docs/extension-preview/color-fvcn/lightblue128.png",
+      "nbu-rate-extension/color-fvcn/lightblue128.png"
+    ],
+    "site/color-fvcn/lightblue16.png": [
+      "docs/color-fvcn/lightblue16.png",
+      "docs/extension-preview/color-fvcn/lightblue16.png",
+      "nbu-rate-extension/color-fvcn/lightblue16.png"
+    ],
+    "site/color-fvcn/lightblue192.png": [
+      "docs/color-fvcn/lightblue192.png"
+    ],
+    "site/color-fvcn/lightblue32.png": [
+      "docs/color-fvcn/lightblue32.png",
+      "docs/extension-preview/color-fvcn/lightblue32.png",
+      "nbu-rate-extension/color-fvcn/lightblue32.png"
+    ],
+    "site/color-fvcn/purple.ico": [
+      "docs/color-fvcn/purple.ico",
+      "docs/extension-preview/color-fvcn/purple.ico",
+      "nbu-rate-extension/color-fvcn/purple.ico"
+    ],
+    "site/color-fvcn/purple128.png": [
+      "docs/color-fvcn/purple128.png",
+      "docs/color-fvcn/purple192.png",
+      "docs/developer/icon-4.png",
+      "docs/extension-preview/color-fvcn/purple128.png",
+      "nbu-rate-extension/color-fvcn/purple128.png"
+    ],
+    "site/color-fvcn/purple16.png": [
+      "docs/color-fvcn/purple16.png",
+      "docs/extension-preview/color-fvcn/purple16.png",
+      "nbu-rate-extension/color-fvcn/purple16.png"
+    ],
+    "site/color-fvcn/purple32.png": [
+      "docs/color-fvcn/purple32.png",
+      "docs/extension-preview/color-fvcn/purple32.png",
+      "nbu-rate-extension/color-fvcn/purple32.png"
+    ],
+    "site/color-fvcn/red.ico": [
+      "docs/color-fvcn/red.ico",
+      "docs/extension-preview/color-fvcn/red.ico",
+      "nbu-rate-extension/color-fvcn/red.ico"
+    ],
+    "site/color-fvcn/red128.png": [
+      "docs/color-fvcn/red128.png",
+      "docs/developer/icon-7.png",
+      "docs/extension-preview/color-fvcn/red128.png",
+      "nbu-rate-extension/color-fvcn/red128.png"
+    ],
+    "site/color-fvcn/red16.png": [
+      "docs/color-fvcn/red16.png",
+      "docs/extension-preview/color-fvcn/red16.png",
+      "nbu-rate-extension/color-fvcn/red16.png"
+    ],
+    "site/color-fvcn/red192.png": [
+      "docs/color-fvcn/red192.png"
+    ],
+    "site/color-fvcn/red32.png": [
+      "docs/color-fvcn/red32.png",
+      "docs/extension-preview/color-fvcn/red32.png",
+      "nbu-rate-extension/color-fvcn/red32.png"
+    ],
+    "site/crypto-logos/original-ADA.png": [
+      "docs/crypto-logos/original-ADA.png"
+    ],
+    "site/crypto-logos/original-APT.png": [
+      "docs/crypto-logos/original-APT.png"
+    ],
+    "site/crypto-logos/original-ARB.jpg": [
+      "docs/crypto-logos/original-ARB.jpg"
+    ],
+    "site/crypto-logos/original-AVAX.png": [
+      "docs/crypto-logos/original-AVAX.png"
+    ],
+    "site/crypto-logos/original-BNB.png": [
+      "docs/crypto-logos/original-BNB.png"
+    ],
+    "site/crypto-logos/original-BTC.png": [
+      "docs/crypto-logos/original-BTC.png"
+    ],
+    "site/crypto-logos/original-DAI.png": [
+      "docs/crypto-logos/original-DAI.png"
+    ],
+    "site/crypto-logos/original-DOGE.svg": [
+      "docs/crypto-logos/original-DOGE.svg"
+    ],
+    "site/crypto-logos/original-DOT.jpg": [
+      "docs/crypto-logos/original-DOT.jpg"
+    ],
+    "site/crypto-logos/original-ETH.png": [
+      "docs/crypto-logos/original-ETH.png"
+    ],
+    "site/crypto-logos/original-GRAM.png": [
+      "docs/crypto-logos/original-GRAM.png"
+    ],
+    "site/crypto-logos/original-LINK.png": [
+      "docs/crypto-logos/original-LINK.png"
+    ],
+    "site/crypto-logos/original-LTC.png": [
+      "docs/crypto-logos/original-LTC.png"
+    ],
+    "site/crypto-logos/original-NEAR.jpg": [
+      "docs/crypto-logos/original-NEAR.jpg"
+    ],
+    "site/crypto-logos/original-OP.png": [
+      "docs/crypto-logos/original-OP.png"
+    ],
+    "site/crypto-logos/original-SOL.png": [
+      "docs/crypto-logos/original-SOL.png"
+    ],
+    "site/crypto-logos/original-SUI.png": [
+      "docs/crypto-logos/original-SUI.png"
+    ],
+    "site/crypto-logos/original-TRX.png": [
+      "docs/crypto-logos/original-TRX.png"
+    ],
+    "site/crypto-logos/original-UNI.png": [
+      "docs/crypto-logos/original-UNI.png"
+    ],
+    "site/crypto-logos/original-USDC.png": [
+      "docs/crypto-logos/original-USDC.png"
+    ],
+    "site/crypto-logos/original-USDT.png": [
+      "docs/crypto-logos/original-USDT.png"
+    ],
+    "site/crypto-logos/original-WBTC.png": [
+      "docs/crypto-logos/original-WBTC.png"
+    ],
+    "site/crypto-logos/original-XLM.svg": [
+      "docs/crypto-logos/original-XLM.svg"
+    ],
+    "site/crypto-logos/original-XRP.svg": [
+      "docs/crypto-logos/original-XRP.svg"
+    ],
+    "site/crypto-logos/small-ADA.webp": [
+      "docs/crypto-logos/small-ADA.webp"
+    ],
+    "site/crypto-logos/small-APT.webp": [
+      "docs/crypto-logos/small-APT.webp"
+    ],
+    "site/crypto-logos/small-ARB.webp": [
+      "docs/crypto-logos/small-ARB.webp"
+    ],
+    "site/crypto-logos/small-AVAX.webp": [
+      "docs/crypto-logos/small-AVAX.webp"
+    ],
+    "site/crypto-logos/small-BNB.webp": [
+      "docs/crypto-logos/small-BNB.webp"
+    ],
+    "site/crypto-logos/small-BTC.webp": [
+      "docs/crypto-logos/small-BTC.webp"
+    ],
+    "site/crypto-logos/small-DAI.webp": [
+      "docs/crypto-logos/small-DAI.webp"
+    ],
+    "site/crypto-logos/small-DOT.webp": [
+      "docs/crypto-logos/small-DOT.webp"
+    ],
+    "site/crypto-logos/small-ETH.webp": [
+      "docs/crypto-logos/small-ETH.webp"
+    ],
+    "site/crypto-logos/small-GRAM.webp": [
+      "docs/crypto-logos/small-GRAM.webp"
+    ],
+    "site/crypto-logos/small-LINK.webp": [
+      "docs/crypto-logos/small-LINK.webp"
+    ],
+    "site/crypto-logos/small-LTC.webp": [
+      "docs/crypto-logos/small-LTC.webp"
+    ],
+    "site/crypto-logos/small-NEAR.webp": [
+      "docs/crypto-logos/small-NEAR.webp"
+    ],
+    "site/crypto-logos/small-OP.webp": [
+      "docs/crypto-logos/small-OP.webp"
+    ],
+    "site/crypto-logos/small-SOL.webp": [
+      "docs/crypto-logos/small-SOL.webp"
+    ],
+    "site/crypto-logos/small-SUI.webp": [
+      "docs/crypto-logos/small-SUI.webp"
+    ],
+    "site/crypto-logos/small-TRX.webp": [
+      "docs/crypto-logos/small-TRX.webp"
+    ],
+    "site/crypto-logos/small-UNI.webp": [
+      "docs/crypto-logos/small-UNI.webp"
+    ],
+    "site/crypto-logos/small-USDC.webp": [
+      "docs/crypto-logos/small-USDC.webp"
+    ],
+    "site/crypto-logos/small-USDT.webp": [
+      "docs/crypto-logos/small-USDT.webp"
+    ],
+    "site/crypto-logos/small-WBTC.webp": [
+      "docs/crypto-logos/small-WBTC.webp"
+    ],
+    "site/crypto-stocks/binance.svg": [
+      "docs/crypto-stocks/binance.svg"
+    ],
+    "site/crypto-stocks/bybit.svg": [
+      "docs/crypto-stocks/bybit.svg",
+      "docs/privacy/index.html"
+    ],
+    "site/crypto-stocks/ibkr.svg": [
+      "docs/crypto-stocks/ibkr.svg"
+    ],
+    "site/crypto-stocks/investing.svg": [
+      "docs/crypto-stocks/investing.svg"
+    ],
+    "site/crypto-stocks/kraken.svg": [
+      "docs/crypto-stocks/kraken.svg"
+    ],
+    "site/crypto-stocks/trading212.svg": [
+      "docs/crypto-stocks/trading212.svg"
+    ],
+    "site/crypto-stocks/whitebit.svg": [
+      "docs/crypto-stocks/whitebit.svg"
+    ],
+    "site/developer/avatar.webp": [
+      "docs/developer/avatar.webp"
+    ],
+    "site/extension-preview/banks/mono.png": [
+      "docs/extension-preview/banks/mono.png",
+      "nbu-rate-extension/banks/mono.png"
+    ],
+    "site/extension-preview/banks/nbu.png": [
+      "docs/extension-preview/banks/nbu.png",
+      "nbu-rate-extension/banks/nbu.png"
+    ],
+    "site/extension-preview/banks/privat.png": [
+      "docs/extension-preview/banks/privat.png",
+      "nbu-rate-extension/banks/privat.png"
+    ],
+    "site/extension-preview/color-fvcn/favicon.ico": [
+      "docs/extension-preview/color-fvcn/favicon.ico",
+      "docs/extension-preview/favicon.ico",
+      "nbu-rate-extension/color-fvcn/favicon.ico",
+      "nbu-rate-extension/favicon.ico"
+    ],
+    "site/extension-preview/color-fvcn/icon128.png": [
+      "docs/extension-preview/color-fvcn/icon128.png",
+      "docs/extension-preview/icon128.png",
+      "nbu-rate-extension/color-fvcn/icon128.png",
+      "nbu-rate-extension/icon128.png"
+    ],
+    "site/extension-preview/color-fvcn/icon16.png": [
+      "docs/extension-preview/color-fvcn/icon16.png",
+      "docs/extension-preview/icon16.png",
+      "nbu-rate-extension/color-fvcn/icon16.png",
+      "nbu-rate-extension/icon16.png"
+    ],
+    "site/extension-preview/color-fvcn/icon32.png": [
+      "docs/extension-preview/color-fvcn/icon32.png",
+      "docs/extension-preview/icon32.png",
+      "nbu-rate-extension/color-fvcn/icon32.png",
+      "nbu-rate-extension/icon32.png"
+    ],
+    "site/extension-preview/flags/eu.png": [
+      "docs/extension-preview/flags/eu.png",
+      "nbu-rate-extension/flags/eu.png"
+    ],
+    "site/favicon/apple-touch-icon.png": [
+      "docs/favicon/apple-touch-icon.png"
+    ],
+    "site/favicon/favicon-16x16.png": [
+      "docs/favicon/favicon-16x16.png"
+    ],
+    "site/favicon/favicon-32x32.png": [
+      "docs/favicon/favicon-32x32.png"
+    ],
+    "site/favicon/favicon-96x96.png": [
+      "docs/developer/icon-1.png",
+      "docs/favicon/favicon-96x96.png"
+    ],
+    "site/favicon/favicon.ico": [
+      "docs/developer/favicon.ico",
+      "docs/favicon.ico",
+      "docs/favicon/favicon.ico"
+    ],
+    "site/favicon/favicon.svg": [
+      "docs/favicon/favicon.svg"
+    ],
+    "site/favicon/web-app-manifest-192x192.png": [
+      "docs/favicon/web-app-manifest-192x192.png"
+    ],
+    "site/favicon/web-app-manifest-512x512.png": [
+      "docs/favicon/web-app-manifest-512x512.png"
+    ],
+    "site/flags/ae.png": [
+      "docs/extension-preview/flags/ae.png",
+      "docs/flags/ae.png",
+      "nbu-rate-extension/flags/ae.png"
+    ],
+    "site/flags/au.png": [
+      "docs/extension-preview/flags/au.png",
+      "docs/flags/au.png",
+      "nbu-rate-extension/flags/au.png"
+    ],
+    "site/flags/az.png": [
+      "docs/extension-preview/flags/az.png",
+      "docs/flags/az.png",
+      "nbu-rate-extension/flags/az.png"
+    ],
+    "site/flags/bd.png": [
+      "docs/extension-preview/flags/bd.png",
+      "docs/flags/bd.png",
+      "nbu-rate-extension/flags/bd.png"
+    ],
+    "site/flags/bg.png": [
+      "docs/extension-preview/flags/bg.png",
+      "docs/flags/bg.png",
+      "nbu-rate-extension/flags/bg.png"
+    ],
+    "site/flags/ca.png": [
+      "docs/extension-preview/flags/ca.png",
+      "docs/flags/ca.png",
+      "nbu-rate-extension/flags/ca.png"
+    ],
+    "site/flags/ch.png": [
+      "docs/extension-preview/flags/ch.png",
+      "docs/flags/ch.png",
+      "nbu-rate-extension/flags/ch.png"
+    ],
+    "site/flags/cn.png": [
+      "docs/extension-preview/flags/cn.png",
+      "docs/flags/cn.png",
+      "nbu-rate-extension/flags/cn.png"
+    ],
+    "site/flags/cz.png": [
+      "docs/extension-preview/flags/cz.png",
+      "docs/flags/cz.png",
+      "nbu-rate-extension/flags/cz.png"
+    ],
+    "site/flags/dk.png": [
+      "docs/extension-preview/flags/dk.png",
+      "docs/flags/dk.png",
+      "nbu-rate-extension/flags/dk.png"
+    ],
+    "site/flags/dz.png": [
+      "docs/extension-preview/flags/dz.png",
+      "docs/flags/dz.png",
+      "nbu-rate-extension/flags/dz.png"
+    ],
+    "site/flags/eg.png": [
+      "docs/extension-preview/flags/eg.png",
+      "docs/flags/eg.png",
+      "nbu-rate-extension/flags/eg.png"
+    ],
+    "site/flags/eu.png": [
+      "docs/flags/eu.png"
+    ],
+    "site/flags/gb.png": [
+      "docs/extension-preview/flags/gb.png",
+      "docs/flags/gb.png",
+      "nbu-rate-extension/flags/gb.png"
+    ],
+    "site/flags/ge.png": [
+      "docs/extension-preview/flags/ge.png",
+      "docs/flags/ge.png",
+      "nbu-rate-extension/flags/ge.png"
+    ],
+    "site/flags/hk.png": [
+      "docs/extension-preview/flags/hk.png",
+      "docs/flags/hk.png",
+      "nbu-rate-extension/flags/hk.png"
+    ],
+    "site/flags/hu.png": [
+      "docs/extension-preview/flags/hu.png",
+      "docs/flags/hu.png",
+      "nbu-rate-extension/flags/hu.png"
+    ],
+    "site/flags/id.png": [
+      "docs/extension-preview/flags/id.png",
+      "docs/flags/id.png",
+      "nbu-rate-extension/flags/id.png"
+    ],
+    "site/flags/il.png": [
+      "docs/extension-preview/flags/il.png",
+      "docs/flags/il.png",
+      "nbu-rate-extension/flags/il.png"
+    ],
+    "site/flags/in.png": [
+      "docs/extension-preview/flags/in.png",
+      "docs/flags/in.png",
+      "nbu-rate-extension/flags/in.png"
+    ],
+    "site/flags/iq.png": [
+      "docs/extension-preview/flags/iq.png",
+      "docs/flags/iq.png",
+      "nbu-rate-extension/flags/iq.png"
+    ],
+    "site/flags/ir.png": [
+      "docs/extension-preview/flags/ir.png",
+      "docs/flags/ir.png",
+      "nbu-rate-extension/flags/ir.png"
+    ],
+    "site/flags/jp.png": [
+      "docs/extension-preview/flags/jp.png",
+      "docs/flags/jp.png",
+      "nbu-rate-extension/flags/jp.png"
+    ],
+    "site/flags/kr.png": [
+      "docs/extension-preview/flags/kr.png",
+      "docs/flags/kr.png",
+      "nbu-rate-extension/flags/kr.png"
+    ],
+    "site/flags/kz.png": [
+      "docs/extension-preview/flags/kz.png",
+      "docs/flags/kz.png",
+      "nbu-rate-extension/flags/kz.png"
+    ],
+    "site/flags/lb.png": [
+      "docs/extension-preview/flags/lb.png",
+      "docs/flags/lb.png",
+      "nbu-rate-extension/flags/lb.png"
+    ],
+    "site/flags/md.png": [
+      "docs/extension-preview/flags/md.png",
+      "docs/flags/md.png",
+      "nbu-rate-extension/flags/md.png"
+    ],
+    "site/flags/mx.png": [
+      "docs/extension-preview/flags/mx.png",
+      "docs/flags/mx.png",
+      "nbu-rate-extension/flags/mx.png"
+    ],
+    "site/flags/my.png": [
+      "docs/extension-preview/flags/my.png",
+      "docs/flags/my.png",
+      "nbu-rate-extension/flags/my.png"
+    ],
+    "site/flags/no.png": [
+      "docs/extension-preview/flags/no.png",
+      "docs/flags/no.png",
+      "nbu-rate-extension/flags/no.png"
+    ],
+    "site/flags/nz.png": [
+      "docs/extension-preview/flags/nz.png",
+      "docs/flags/nz.png",
+      "nbu-rate-extension/flags/nz.png"
+    ],
+    "site/flags/pk.png": [
+      "docs/extension-preview/flags/pk.png",
+      "docs/flags/pk.png",
+      "nbu-rate-extension/flags/pk.png"
+    ],
+    "site/flags/pl.png": [
+      "docs/extension-preview/flags/pl.png",
+      "docs/flags/pl.png",
+      "nbu-rate-extension/flags/pl.png"
+    ],
+    "site/flags/ro.png": [
+      "docs/extension-preview/flags/ro.png",
+      "docs/flags/ro.png",
+      "nbu-rate-extension/flags/ro.png"
+    ],
+    "site/flags/rs.png": [
+      "docs/extension-preview/flags/rs.png",
+      "docs/flags/rs.png",
+      "nbu-rate-extension/flags/rs.png"
+    ],
+    "site/flags/sa.png": [
+      "docs/extension-preview/flags/sa.png",
+      "docs/flags/sa.png",
+      "nbu-rate-extension/flags/sa.png"
+    ],
+    "site/flags/sd.png": [
+      "docs/extension-preview/flags/sd.png",
+      "docs/flags/sd.png",
+      "nbu-rate-extension/flags/sd.png"
+    ],
+    "site/flags/se.png": [
+      "docs/extension-preview/flags/se.png",
+      "docs/flags/se.png",
+      "nbu-rate-extension/flags/se.png"
+    ],
+    "site/flags/sg.png": [
+      "docs/extension-preview/flags/sg.png",
+      "docs/flags/sg.png",
+      "nbu-rate-extension/flags/sg.png"
+    ],
+    "site/flags/th.png": [
+      "docs/extension-preview/flags/th.png",
+      "docs/flags/th.png",
+      "nbu-rate-extension/flags/th.png"
+    ],
+    "site/flags/tn.png": [
+      "docs/extension-preview/flags/tn.png",
+      "docs/flags/tn.png",
+      "nbu-rate-extension/flags/tn.png"
+    ],
+    "site/flags/tr.png": [
+      "docs/extension-preview/flags/tr.png",
+      "docs/flags/tr.png",
+      "nbu-rate-extension/flags/tr.png"
+    ],
+    "site/flags/ua.png": [
+      "docs/extension-preview/flags/ua.png",
+      "docs/flags/ua.png",
+      "nbu-rate-extension/flags/ua.png"
+    ],
+    "site/flags/us.png": [
+      "docs/extension-preview/flags/us.png",
+      "docs/flags/us.png",
+      "nbu-rate-extension/flags/us.png"
+    ],
+    "site/flags/vn.png": [
+      "docs/extension-preview/flags/vn.png",
+      "docs/flags/vn.png",
+      "nbu-rate-extension/flags/vn.png"
+    ],
+    "site/flags/xa.png": [
+      "docs/flags/xa.png"
+    ],
+    "site/flags/za.png": [
+      "docs/extension-preview/flags/za.png",
+      "docs/flags/za.png",
+      "nbu-rate-extension/flags/za.png"
+    ],
+    "site/markers/XAG.svg": [
+      "docs/home-base.css",
+      "docs/nbu-app.js"
+    ],
+    "site/markers/XAU.svg": [
+      "docs/home-base.css",
+      "docs/nbu-app.js"
+    ],
+    "site/markers/XDR.svg": [
+      "docs/home-base.css",
+      "docs/nbu-app.js"
+    ],
+    "site/markers/XPD.svg": [
+      "docs/home-base.css",
+      "docs/nbu-app.js"
+    ],
+    "site/markers/XPT.svg": [
+      "docs/home-base.css",
+      "docs/nbu-app.js"
+    ],
+    "site/nbu.webp": [
+      "docs/nbu.webp"
+    ],
+    "site/stock-logos/AAPL.svg": [
+      "docs/stock-logos/AAPL.svg"
+    ],
+    "site/stock-logos/ADBE.ico": [
+      "docs/stock-logos/ADBE.ico"
+    ],
+    "site/stock-logos/AMD.jpg": [
+      "docs/stock-logos/AMD.jpg"
+    ],
+    "site/stock-logos/AMZN.svg": [
+      "docs/stock-logos/AMZN.svg"
+    ],
+    "site/stock-logos/ASML.ico": [
+      "docs/stock-logos/ASML.ico"
+    ],
+    "site/stock-logos/AST.WA.png": [
+      "docs/stock-logos/AST.WA.png"
+    ],
+    "site/stock-logos/AVGO.png": [
+      "docs/stock-logos/AVGO.png"
+    ],
+    "site/stock-logos/BAC.ico": [
+      "docs/stock-logos/BAC.ico"
+    ],
+    "site/stock-logos/BAC.png": [
+      "docs/stock-logos/BAC.png"
+    ],
+    "site/stock-logos/BRK-B.svg": [
+      "docs/stock-logos/BRK-B.svg"
+    ],
+    "site/stock-logos/CAT.png": [
+      "docs/stock-logos/CAT.png"
+    ],
+    "site/stock-logos/COST.svg": [
+      "docs/stock-logos/COST.svg"
+    ],
+    "site/stock-logos/CRM.ico": [
+      "docs/stock-logos/CRM.ico"
+    ],
+    "site/stock-logos/CRM.png": [
+      "docs/stock-logos/CRM.png"
+    ],
+    "site/stock-logos/CSCO.ico": [
+      "docs/stock-logos/CSCO.ico"
+    ],
+    "site/stock-logos/CSCO.svg": [
+      "docs/stock-logos/CSCO.svg"
+    ],
+    "site/stock-logos/CVX.png": [
+      "docs/stock-logos/CVX.png"
+    ],
+    "site/stock-logos/DIS.ico": [
+      "docs/stock-logos/DIS.ico"
+    ],
+    "site/stock-logos/DIS.png": [
+      "docs/stock-logos/DIS.png"
+    ],
+    "site/stock-logos/FXPO.L.ico": [
+      "docs/stock-logos/FXPO.L.ico"
+    ],
+    "site/stock-logos/FXPO.L.png": [
+      "docs/stock-logos/FXPO.L.png"
+    ],
+    "site/stock-logos/GOOGL.svg": [
+      "docs/stock-logos/GOOGL.svg"
+    ],
+    "site/stock-logos/IBM.ico": [
+      "docs/stock-logos/IBM.ico"
+    ],
+    "site/stock-logos/IBM.png": [
+      "docs/stock-logos/IBM.png"
+    ],
+    "site/stock-logos/IMC.WA.webp": [
+      "docs/stock-logos/IMC.WA.webp"
+    ],
+    "site/stock-logos/INTC.png": [
+      "docs/stock-logos/INTC.png"
+    ],
+    "site/stock-logos/JNJ.png": [
+      "docs/stock-logos/JNJ.png"
+    ],
+    "site/stock-logos/JNJ.svg": [
+      "docs/stock-logos/JNJ.svg"
+    ],
+    "site/stock-logos/JPM.png": [
+      "docs/stock-logos/JPM.png"
+    ],
+    "site/stock-logos/KER.WA.png": [
+      "docs/stock-logos/KER.WA.png"
+    ],
+    "site/stock-logos/KO.ico": [
+      "docs/stock-logos/KO.ico"
+    ],
+    "site/stock-logos/KO.png": [
+      "docs/stock-logos/KO.png"
+    ],
+    "site/stock-logos/KSG.WA.ico": [
+      "docs/stock-logos/KSG.WA.ico"
+    ],
+    "site/stock-logos/KSG.WA.png": [
+      "docs/stock-logos/KSG.WA.png"
+    ],
+    "site/stock-logos/KYIV.ico": [
+      "docs/stock-logos/KYIV.ico"
+    ],
+    "site/stock-logos/KYIV.svg": [
+      "docs/stock-logos/KYIV.svg"
+    ],
+    "site/stock-logos/LLY.ico": [
+      "docs/stock-logos/LLY.ico"
+    ],
+    "site/stock-logos/MA.png": [
+      "docs/stock-logos/MA.png"
+    ],
+    "site/stock-logos/MCD.jpg": [
+      "docs/stock-logos/MCD.jpg"
+    ],
+    "site/stock-logos/MCD.png": [
+      "docs/stock-logos/MCD.png"
+    ],
+    "site/stock-logos/META.ico": [
+      "docs/stock-logos/META.ico"
+    ],
+    "site/stock-logos/META.webp": [
+      "docs/stock-logos/META.webp"
+    ],
+    "site/stock-logos/MHPC.L.png": [
+      "docs/stock-logos/MHPC.L.png"
+    ],
+    "site/stock-logos/MSFT.ico": [
+      "docs/stock-logos/MSFT.ico"
+    ],
+    "site/stock-logos/MSFT.jpg": [
+      "docs/stock-logos/MSFT.jpg"
+    ],
+    "site/stock-logos/MU.ico": [
+      "docs/stock-logos/MU.ico"
+    ],
+    "site/stock-logos/MU.png": [
+      "docs/stock-logos/MU.png"
+    ],
+    "site/stock-logos/NFLX.ico": [
+      "docs/stock-logos/NFLX.ico"
+    ],
+    "site/stock-logos/NFLX.png": [
+      "docs/stock-logos/NFLX.png"
+    ],
+    "site/stock-logos/NVDA-color.svg": [
+      "docs/stock-logos/NVDA-color.svg"
+    ],
+    "site/stock-logos/NVO.png": [
+      "docs/stock-logos/NVO.png"
+    ],
+    "site/stock-logos/ORCL.ico": [
+      "docs/stock-logos/ORCL.ico"
+    ],
+    "site/stock-logos/PEP.ico": [
+      "docs/stock-logos/PEP.ico"
+    ],
+    "site/stock-logos/PEP.png": [
+      "docs/stock-logos/PEP.png"
+    ],
+    "site/stock-logos/PLTR.ico": [
+      "docs/stock-logos/PLTR.ico"
+    ],
+    "site/stock-logos/QCOM.png": [
+      "docs/stock-logos/QCOM.png"
+    ],
+    "site/stock-logos/RACE.png": [
+      "docs/stock-logos/RACE.png"
+    ],
+    "site/stock-logos/SAP.png": [
+      "docs/stock-logos/SAP.png"
+    ],
+    "site/stock-logos/SHEL.ico": [
+      "docs/stock-logos/SHEL.ico"
+    ],
+    "site/stock-logos/SHEL.png": [
+      "docs/stock-logos/SHEL.png"
+    ],
+    "site/stock-logos/SONY.png": [
+      "docs/stock-logos/SONY.png"
+    ],
+    "site/stock-logos/TSLA-color.svg": [
+      "docs/stock-logos/TSLA-color.svg"
+    ],
+    "site/stock-logos/TSM.ico": [
+      "docs/stock-logos/TSM.ico"
+    ],
+    "site/stock-logos/TSM.png": [
+      "docs/stock-logos/TSM.png"
+    ],
+    "site/stock-logos/UBER.ico": [
+      "docs/stock-logos/UBER.ico"
+    ],
+    "site/stock-logos/UBER.png": [
+      "docs/stock-logos/UBER.png"
+    ],
+    "site/stock-logos/V.png": [
+      "docs/stock-logos/V.png"
+    ],
+    "site/stock-logos/WMT.png": [
+      "docs/stock-logos/WMT.png"
+    ],
+    "site/stock-logos/XOM.ico": [
+      "docs/stock-logos/XOM.ico"
+    ],
+    "site/stock-logos/XOM.png": [
+      "docs/stock-logos/XOM.png"
+    ],
+    "site/stock-logos/builtin-AMD.svg": [
+      "docs/stock-logos/builtin-AMD.svg"
+    ],
+    "site/stock-logos/builtin-CRM.svg": [
+      "docs/stock-logos/builtin-CRM.svg"
+    ],
+    "site/stock-logos/builtin-CSCO.svg": [
+      "docs/stock-logos/builtin-CSCO.svg"
+    ],
+    "site/stock-logos/builtin-KO.svg": [
+      "docs/stock-logos/builtin-KO.svg"
+    ],
+    "site/stock-logos/builtin-SAP.svg": [
+      "docs/stock-logos/builtin-SAP.svg"
+    ],
+    "site/stock-logos/small-AST.WA.webp": [
+      "docs/stock-logos/small-AST.WA.webp"
+    ],
+    "site/stock-logos/small-BAC.webp": [
+      "docs/stock-logos/small-BAC.webp"
+    ],
+    "site/stock-logos/small-CAT.webp": [
+      "docs/stock-logos/small-CAT.webp"
+    ],
+    "site/stock-logos/small-DIS.webp": [
+      "docs/stock-logos/small-DIS.webp"
+    ],
+    "site/stock-logos/small-FXPO.L.webp": [
+      "docs/stock-logos/small-FXPO.L.webp"
+    ],
+    "site/stock-logos/small-JPM.webp": [
+      "docs/stock-logos/small-JPM.webp"
+    ],
+    "site/stock-logos/small-KER.WA.webp": [
+      "docs/stock-logos/small-KER.WA.webp"
+    ],
+    "site/stock-logos/small-KSG.WA.webp": [
+      "docs/stock-logos/small-KSG.WA.webp"
+    ],
+    "site/stock-logos/small-MCD.webp": [
+      "docs/stock-logos/small-MCD.webp"
+    ],
+    "site/stock-logos/small-MHPC.L.webp": [
+      "docs/stock-logos/small-MHPC.L.webp"
+    ],
+    "site/stock-logos/small-TSM.webp": [
+      "docs/stock-logos/small-TSM.webp"
+    ],
+    "site/svg/XAU-XAG-XPT-XPD.svg": [
+      "docs/svg/XAU-XAG-XPT-XPD.svg"
+    ],
+    "site/svg/chrome.svg": [
+      "docs/svg/chrome.svg"
+    ],
+    "site/svg/edge.svg": [
+      "docs/svg/edge.svg"
+    ],
+    "site/svg/firefox.svg": [
+      "docs/svg/firefox.svg"
+    ],
+    "site/svg/github.svg": [
+      "docs/svg/github.svg"
+    ],
+    "site/svg/hryvnia.svg": [
+      "docs/svg/hryvnia.svg",
+      "nbu-rate-extension/svg/hryvnia.svg"
+    ],
+    "site/svg/web.svg": [
+      "docs/svg/web.svg",
+      "nbu-rate-extension/svg/web.svg"
+    ],
+    "site/ui/author.webp": [
+      "docs/ui/author.webp"
+    ],
+    "site/ui/brand.webp": [
+      "docs/ui/brand.webp"
+    ],
+    "site/ui/chrome.webp": [
+      "docs/ui/chrome.webp"
+    ],
+    "site/ui/edge.webp": [
+      "docs/ui/edge.webp"
+    ],
+    "site/ui/firefox.webp": [
+      "docs/ui/firefox.webp"
+    ],
+    "site/ui/usdt.webp": [
+      "docs/ui/usdt.webp"
+    ],
+    "site/widget/icon.png": [
+      "docs/extension-preview/color-fvcn/icon48.png",
+      "docs/extension-preview/icon48.png",
+      "docs/widget/icon.png",
+      "nbu-rate-extension/color-fvcn/icon48.png",
+      "nbu-rate-extension/icon48.png"
+    ],
+    "svg/accent.svg": [
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/accessibility.svg": [
+      "NBU-Rate-icons/svg/accessibility.svg",
+      "docs/developer/index.html",
+      "docs/index.html",
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/analytics.svg": [
+      "docs/index.html"
+    ],
+    "svg/archive.svg": [
+      "docs/developer/index.html"
+    ],
+    "svg/arrow-right.svg": [
+      "docs/index.html"
+    ],
+    "svg/arrow-up-right.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/asset-search.svg": [
+      "docs/banks/index.html"
+    ],
+    "svg/assets.svg": [
+      "docs/banks/index.html"
+    ],
+    "svg/automation.svg": [
+      "NBU-Rate-icons/svg/automation.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/background.svg": [
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/bank-building.svg": [
+      "docs/index.html"
+    ],
+    "svg/bank-calculator.svg": [
+      "docs/index.html"
+    ],
+    "svg/bank-columns.svg": [
+      "docs/extension-preview/popup.html",
+      "nbu-rate-extension/popup.html"
+    ],
+    "svg/bank-outline.svg": [
+      "docs/about/index.html",
+      "docs/index.html"
+    ],
+    "svg/banks.svg": [
+      "NBU-Rate-icons/svg/banks.svg",
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/index.html",
+      "docs/market-pages.css",
+      "docs/offline.html",
+      "docs/privacy/index.html"
+    ],
+    "svg/bitcoin.svg": [
+      "docs/index.html"
+    ],
+    "svg/briefcase.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/buy.svg": [
+      "docs/banks/index.html"
+    ],
+    "svg/cache.svg": [
+      "NBU-Rate-icons/svg/cache.svg",
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/about/index.html",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/developer/index.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/offline.html",
+      "docs/privacy/index.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/calculator-small.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/calculator.svg": [
+      "NBU-Rate-icons/svg/calculator.svg"
+    ],
+    "svg/card.svg": [
+      "NBU-Rate-icons/svg/card.svg",
+      "docs/index.html"
+    ],
+    "svg/chart-line.svg": [
+      "docs/extension-preview/popup.html",
+      "docs/graphics/index.html",
+      "nbu-rate-extension/popup.html"
+    ],
+    "svg/chart.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/check.svg": [
+      "docs/about/index.html",
+      "docs/banks/index.html",
+      "docs/index.html"
+    ],
+    "svg/chevron-down.svg": [
+      "docs/banks/index.html",
+      "docs/index.html",
+      "docs/nbu-app.js"
+    ],
+    "svg/chevron-left.svg": [
+      "docs/index.html",
+      "docs/portal.js"
+    ],
+    "svg/chevron-right.svg": [
+      "docs/about/index.html",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/developer/index.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/portal.js",
+      "docs/privacy/index.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/chrome.svg": [
+      "nbu-rate-extension/svg/chrome.svg"
+    ],
+    "svg/cities.svg": [
+      "NBU-Rate-icons/svg/cities.svg",
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/index.html",
+      "docs/market-pages.css",
+      "docs/offline.html",
+      "docs/privacy/index.html"
+    ],
+    "svg/clear-cache.svg": [
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/close.svg": [
+      "docs/banks/index.html",
+      "docs/company-profiles.js",
+      "docs/index.html",
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/cloud.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/code-slash.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/code.svg": [
+      "NBU-Rate-icons/svg/code.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/coinbase.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/coingecko.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/coins.svg": [
+      "docs/index.html"
+    ],
+    "svg/compare.svg": [
+      "docs/banks/index.html"
+    ],
+    "svg/convert.svg": [
+      "docs/extension-preview/popup.html",
+      "nbu-rate-extension/popup.html"
+    ],
+    "svg/converter.svg": [
+      "NBU-Rate-icons/svg/converter.svg",
+      "docs/index.html"
+    ],
+    "svg/copied.svg": [
+      "docs/nbu-app.js",
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/copy-small.svg": [
+      "docs/developer/index.html"
+    ],
+    "svg/copy.svg": [
+      "NBU-Rate-icons/svg/copy.svg",
+      "docs/index.html"
+    ],
+    "svg/crypto.svg": [
+      "NBU-Rate-icons/svg/crypto.svg",
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/index.html",
+      "docs/market-pages.css",
+      "docs/offline.html"
+    ],
+    "svg/data.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/database.svg": [
+      "NBU-Rate-icons/svg/database.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/desktop-add.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/desktop.svg": [
+      "docs/index.html",
+      "docs/privacy/index.html"
+    ],
+    "svg/developer.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/discord.svg": [
+      "NBU-Rate-icons/svg/discord.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/document.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/dollar-line.svg": [
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/dollar.svg": [
+      "NBU-Rate-icons/svg/dollar.svg"
+    ],
+    "svg/donate.svg": [
+      "docs/developer/index.html"
+    ],
+    "svg/donatello.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/download.svg": [
+      "NBU-Rate-icons/svg/download.svg",
+      "docs/index.html"
+    ],
+    "svg/edge.svg": [
+      "nbu-rate-extension/svg/edge.svg"
+    ],
+    "svg/equal.svg": [
+      "docs/banks/index.html"
+    ],
+    "svg/euro.svg": [
+      "NBU-Rate-icons/svg/euro.svg"
+    ],
+    "svg/exchange.svg": [
+      "docs/index.html"
+    ],
+    "svg/expand.svg": [
+      "docs/index.html"
+    ],
+    "svg/extension.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/external-link.svg": [
+      "NBU-Rate-icons/svg/external-link.svg",
+      "docs/about/index.html",
+      "docs/index.html",
+      "docs/nbu-app.js",
+      "docs/privacy/index.html"
+    ],
+    "svg/fee.svg": [
+      "NBU-Rate-icons/svg/fee.svg",
+      "docs/index.html"
+    ],
+    "svg/feedback.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/firefox.svg": [
+      "nbu-rate-extension/svg/firefox.svg"
+    ],
+    "svg/fop.svg": [
+      "docs/index.html"
+    ],
+    "svg/franc.svg": [
+      "NBU-Rate-icons/svg/franc.svg"
+    ],
+    "svg/github-mark.svg": [
+      "docs/developer/index.html"
+    ],
+    "svg/github-outline.svg": [
+      "nbu-rate-extension/svg/github.svg"
+    ],
+    "svg/github.svg": [
+      "NBU-Rate-icons/svg/github.svg",
+      "docs/privacy/index.html"
+    ],
+    "svg/globe.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/graphics.svg": [
+      "NBU-Rate-icons/svg/graphics.svg",
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/index.html",
+      "docs/market-pages.css",
+      "docs/offline.html"
+    ],
+    "svg/grid.svg": [
+      "docs/index.html"
+    ],
+    "svg/history.svg": [
+      "NBU-Rate-icons/svg/history.svg",
+      "docs/index.html"
+    ],
+    "svg/home-rounded.svg": [
+      "docs/about/index.html",
+      "docs/developer/index.html",
+      "docs/market-pages.css",
+      "docs/privacy/index.html"
+    ],
+    "svg/home.svg": [
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/offline.html"
+    ],
+    "svg/hryvnia.svg": [
+      "NBU-Rate-icons/svg/hryvnia.svg"
+    ],
+    "svg/info-circle.svg": [
+      "docs/banks/index.html",
+      "docs/index.html"
+    ],
+    "svg/info.svg": [
+      "NBU-Rate-icons/svg/info.svg",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/developer/index.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/institution.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/javascript.svg": [
+      "NBU-Rate-icons/svg/javascript.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/kick.svg": [
+      "NBU-Rate-icons/svg/kick.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/language.svg": [
+      "NBU-Rate-icons/svg/language.svg",
+      "docs/developer/index.html",
+      "docs/index.html",
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/lira.svg": [
+      "NBU-Rate-icons/svg/lira.svg"
+    ],
+    "svg/lock-square.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/lock.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/market-chart.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/menu.svg": [
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/open-data.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/open-link.svg": [
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/developer/index.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/palette.svg": [
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/pause.svg": [
+      "NBU-Rate-icons/svg/pause.svg",
+      "docs/index.html"
+    ],
+    "svg/play.svg": [
+      "NBU-Rate-icons/svg/play.svg",
+      "docs/index.html"
+    ],
+    "svg/pound.svg": [
+      "NBU-Rate-icons/svg/pound.svg"
+    ],
+    "svg/privacy.svg": [
+      "NBU-Rate-icons/svg/privacy.svg",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/developer/index.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/privacy/index.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/private.svg": [
+      "docs/developer/index.html"
+    ],
+    "svg/project-link.svg": [
+      "docs/developer/index.html",
+      "docs/index.html"
+    ],
+    "svg/pulse.svg": [
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/offline.html"
+    ],
+    "svg/pwa.svg": [
+      "NBU-Rate-icons/svg/pwa.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/qr-simple.svg": [
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/index.html",
+      "docs/offline.html"
+    ],
+    "svg/qr.svg": [
+      "NBU-Rate-icons/svg/qr.svg",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/graphics/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/rates.svg": [
+      "NBU-Rate-icons/svg/rates.svg",
+      "docs/index.html"
+    ],
+    "svg/refresh.svg": [
+      "NBU-Rate-icons/svg/refresh.svg",
+      "docs/index.html"
+    ],
+    "svg/reset.svg": [
+      "NBU-Rate-icons/svg/reset.svg",
+      "docs/developer/index.html",
+      "docs/index.html",
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/restore.svg": [
+      "docs/banks/index.html"
+    ],
+    "svg/rupee.svg": [
+      "NBU-Rate-icons/svg/rupee.svg"
+    ],
+    "svg/salary-card.svg": [
+      "docs/index.html"
+    ],
+    "svg/salary.svg": [
+      "NBU-Rate-icons/svg/salary.svg",
+      "docs/calculators/index.html"
+    ],
+    "svg/scales.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/search-small.svg": [
+      "docs/extension-preview/popup.html",
+      "nbu-rate-extension/popup.html"
+    ],
+    "svg/search.svg": [
+      "NBU-Rate-icons/svg/search.svg",
+      "docs/index.html"
+    ],
+    "svg/sell.svg": [
+      "docs/banks/index.html"
+    ],
+    "svg/send.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/server.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/settings-outline.svg": [
+      "docs/index.html",
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/settings.svg": [
+      "NBU-Rate-icons/svg/settings.svg",
+      "docs/about/index.html",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/developer/index.html",
+      "docs/extension-preview/popup.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/privacy/index.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html",
+      "nbu-rate-extension/popup.html"
+    ],
+    "svg/shield-plus.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/sick-leave.svg": [
+      "NBU-Rate-icons/svg/sick-leave.svg",
+      "docs/calculators/index.html"
+    ],
+    "svg/soundcloud.svg": [
+      "NBU-Rate-icons/svg/soundcloud.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/spread.svg": [
+      "docs/index.html"
+    ],
+    "svg/status.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/steam.svg": [
+      "NBU-Rate-icons/svg/steam.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/stocks-chart.svg": [
+      "docs/index.html"
+    ],
+    "svg/stocks.svg": [
+      "NBU-Rate-icons/svg/stocks.svg",
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/index.html",
+      "docs/market-pages.css",
+      "docs/offline.html"
+    ],
+    "svg/support.svg": [
+      "NBU-Rate-icons/svg/support.svg",
+      "docs/about/index.html",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/swap.svg": [
+      "NBU-Rate-icons/svg/swap.svg",
+      "docs/index.html"
+    ],
+    "svg/tax.svg": [
+      "NBU-Rate-icons/svg/tax.svg",
+      "docs/403.html",
+      "docs/404.html",
+      "docs/500.html",
+      "docs/503.html",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/offline.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/telegram-line.svg": [
+      "docs/developer/index.html"
+    ],
+    "svg/telegram.svg": [
+      "NBU-Rate-icons/svg/telegram.svg",
+      "docs/index.html"
+    ],
+    "svg/text.svg": [
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/theme.svg": [
+      "NBU-Rate-icons/svg/theme.svg",
+      "docs/developer/index.html",
+      "docs/index.html",
+      "nbu-rate-extension/options.html"
+    ],
+    "svg/tiktok.svg": [
+      "NBU-Rate-icons/svg/tiktok.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/tools.svg": [
+      "NBU-Rate-icons/svg/tools.svg",
+      "docs/index.html"
+    ],
+    "svg/trash.svg": [
+      "NBU-Rate-icons/svg/trash.svg",
+      "docs/about/index.html",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/developer/index.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/privacy/index.html",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/twitch.svg": [
+      "NBU-Rate-icons/svg/twitch.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/unavailable.svg": [
+      "docs/nbu-app.js"
+    ],
+    "svg/upload.svg": [
+      "NBU-Rate-icons/svg/upload.svg",
+      "docs/calculators/index.html"
+    ],
+    "svg/uptime.svg": [
+      "docs/about/index.html",
+      "docs/banks/index.html",
+      "docs/calculators/index.html",
+      "docs/cities/index.html",
+      "docs/crypto/index.html",
+      "docs/developer/index.html",
+      "docs/graphics/index.html",
+      "docs/index.html",
+      "docs/kurs-dolara/index.html",
+      "docs/kurs-funta/index.html",
+      "docs/kurs-yevro/index.html",
+      "docs/kurs-zlotoho/index.html",
+      "docs/privacy/index.html",
+      "docs/shared-footer.js",
+      "docs/stocks/index.html",
+      "docs/uptime/index.html"
+    ],
+    "svg/user.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/vacation.svg": [
+      "NBU-Rate-icons/svg/vacation.svg",
+      "docs/calculators/index.html"
+    ],
+    "svg/verified.svg": [
+      "docs/about/index.html"
+    ],
+    "svg/web-solid.svg": [
+      "docs/extension-preview/popup.html",
+      "nbu-rate-extension/popup.html"
+    ],
+    "svg/web.svg": [
+      "NBU-Rate-icons/svg/web.svg"
+    ],
+    "svg/widgets.svg": [
+      "docs/graphics/index.html"
+    ],
+    "svg/won.svg": [
+      "NBU-Rate-icons/svg/won.svg"
+    ],
+    "svg/yahoo-finance.svg": [
+      "docs/privacy/index.html"
+    ],
+    "svg/yen.svg": [
+      "NBU-Rate-icons/svg/yen.svg"
+    ],
+    "svg/youtube.svg": [
+      "NBU-Rate-icons/svg/youtube.svg",
+      "docs/developer/index.html"
+    ],
+    "svg/zloty.svg": [
+      "NBU-Rate-icons/svg/zloty.svg"
+    ]
+  }
+}

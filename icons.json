@@ -1,0 +1,577 @@
+{
+  "currencies": {
+    "UAH": "site/flags/ua.png",
+    "USD": "site/flags/us.png",
+    "EUR": "site/flags/eu.png",
+    "GBP": "site/flags/gb.png",
+    "PLN": "site/flags/pl.png",
+    "CNY": "site/flags/cn.png",
+    "CHF": "site/flags/ch.png",
+    "JPY": "site/flags/jp.png",
+    "CAD": "site/flags/ca.png",
+    "AUD": "site/flags/au.png",
+    "TRY": "site/flags/tr.png",
+    "SEK": "site/flags/se.png",
+    "NOK": "site/flags/no.png",
+    "DKK": "site/flags/dk.png",
+    "CZK": "site/flags/cz.png",
+    "HUF": "site/flags/hu.png",
+    "RON": "site/flags/ro.png",
+    "ILS": "site/flags/il.png",
+    "KRW": "site/flags/kr.png",
+    "SGD": "site/flags/sg.png",
+    "HKD": "site/flags/hk.png",
+    "NZD": "site/flags/nz.png",
+    "MXN": "site/flags/mx.png",
+    "INR": "site/flags/in.png",
+    "TND": "site/flags/tn.png",
+    "EGP": "site/flags/eg.png",
+    "DZD": "site/flags/dz.png",
+    "AED": "site/flags/ae.png",
+    "SAR": "site/flags/sa.png",
+    "AZN": "site/flags/az.png",
+    "GEL": "site/flags/ge.png",
+    "KZT": "site/flags/kz.png",
+    "MYR": "site/flags/my.png",
+    "THB": "site/flags/th.png",
+    "MDL": "site/flags/md.png",
+    "ZAR": "site/flags/za.png",
+    "RSD": "site/flags/rs.png",
+    "BDT": "site/flags/bd.png",
+    "IDR": "site/flags/id.png",
+    "LBP": "site/flags/lb.png",
+    "VND": "site/flags/vn.png",
+    "XDR": "site/markers/XDR.svg",
+    "XAU": "site/markers/XAU.svg",
+    "XAG": "site/markers/XAG.svg",
+    "XPT": "site/markers/XPT.svg",
+    "XPD": "site/markers/XPD.svg",
+    "BGN": "site/flags/bg.png",
+    "IQD": "site/flags/iq.png",
+    "IRR": "site/flags/ir.png",
+    "PKR": "site/flags/pk.png",
+    "SDG": "site/flags/sd.png"
+  },
+  "banks": {
+    "a-bank": {
+      "original": "site/bank/a-bank.png",
+      "light": "site/bank/optimized/a-bank-light.png",
+      "dark": "site/bank/optimized/a-bank-light.png"
+    },
+    "accord": {
+      "original": "site/bank/accord.png",
+      "light": "site/bank/optimized/accord-light.png",
+      "dark": "site/bank/optimized/accord-light.png"
+    },
+    "agroprosperis": {
+      "original": "site/bank/agroprosperis.png",
+      "light": "site/bank/optimized/agroprosperis-light.png",
+      "dark": "site/bank/optimized/agroprosperis-dark.png"
+    },
+    "alliance": {
+      "original": "site/bank/alliance.png",
+      "light": "site/bank/optimized/alliance-light.png",
+      "dark": "site/bank/optimized/alliance-dark.png"
+    },
+    "altbank": {
+      "original": "site/bank/altbank.png",
+      "light": "site/bank/optimized/altbank-light.png",
+      "dark": "site/bank/optimized/altbank-dark.png"
+    },
+    "asvio": {
+      "original": "site/bank/asvio.png",
+      "light": "site/bank/optimized/asvio-light.png",
+      "dark": "site/bank/optimized/asvio-dark.png"
+    },
+    "avangard": {
+      "original": "site/bank/avangard.png",
+      "light": "site/bank/optimized/avangard-light.png",
+      "dark": "site/bank/optimized/avangard-light.png"
+    },
+    "bank34": {
+      "original": "site/bank/bank34.png",
+      "light": "site/bank/optimized/bank34-light.png",
+      "dark": "site/bank/optimized/bank34-dark.png"
+    },
+    "bizbank": {
+      "original": "site/bank/bizbank.png",
+      "light": "site/bank/optimized/bizbank-light.png",
+      "dark": "site/bank/optimized/bizbank-dark.png"
+    },
+    "bta": {
+      "original": "site/bank/bta.png"
+    },
+    "citibank": {
+      "original": "site/bank/citibank.png"
+    },
+    "clearing": {
+      "original": "site/bank/clearing.png",
+      "light": "site/bank/optimized/clearing-light.png",
+      "dark": "site/bank/optimized/clearing-dark.png"
+    },
+    "credit-agricole": {
+      "original": "site/bank/credit-agricole.png",
+      "light": "site/bank/optimized/credit-agricole-light.png",
+      "dark": "site/bank/optimized/credit-agricole-dark.png"
+    },
+    "credit-dnipro": {
+      "original": "site/bank/credit-dnipro.png",
+      "light": "site/bank/optimized/credit-dnipro-light.png",
+      "dark": "site/bank/optimized/credit-dnipro-dark.png"
+    },
+    "creditwest": {
+      "original": "site/bank/creditwest.png"
+    },
+    "deutsche": {
+      "original": "site/bank/deutsche.png"
+    },
+    "europrom": {
+      "original": "site/bank/europrom.png"
+    },
+    "family": {
+      "original": "site/bank/family.png",
+      "light": "site/bank/optimized/family-light.png",
+      "dark": "site/bank/optimized/family-dark.png"
+    },
+    "globus": {
+      "original": "site/bank/globus.png",
+      "light": "site/bank/optimized/globus-light.png",
+      "dark": "site/bank/optimized/globus-dark.png"
+    },
+    "grant": {
+      "original": "site/bank/grant.png",
+      "light": "site/bank/optimized/grant-light.png",
+      "dark": "site/bank/optimized/grant-dark.png"
+    },
+    "idea": {
+      "original": "site/bank/idea.png",
+      "light": "site/bank/optimized/idea-light.png",
+      "dark": "site/bank/optimized/idea-light.png"
+    },
+    "industrial": {
+      "original": "site/bank/industrial.png",
+      "light": "site/bank/optimized/industrial-light.png",
+      "dark": "site/bank/optimized/industrial-light.png"
+    },
+    "ing": {
+      "original": "site/bank/ing.png"
+    },
+    "komin": {
+      "original": "site/bank/komin.png",
+      "light": "site/bank/optimized/komin-light.png",
+      "dark": "site/bank/optimized/komin-dark.png"
+    },
+    "kredo": {
+      "original": "site/bank/kredo.png",
+      "light": "site/bank/optimized/kredo-light.png",
+      "dark": "site/bank/optimized/kredo-dark.png"
+    },
+    "krystal": {
+      "original": "site/bank/krystal.png",
+      "light": "site/bank/optimized/krystal-light.png",
+      "dark": "site/bank/optimized/krystal-dark.png"
+    },
+    "lviv": {
+      "original": "site/bank/lviv.png",
+      "light": "site/bank/optimized/lviv-light.png",
+      "dark": "site/bank/optimized/lviv-dark.png"
+    },
+    "metabank": {
+      "original": "site/bank/metabank.png",
+      "light": "site/bank/optimized/metabank-light.png",
+      "dark": "site/bank/optimized/metabank-dark.png"
+    },
+    "mib": {
+      "original": "site/bank/mib.png",
+      "light": "site/bank/optimized/mib-light.png",
+      "dark": "site/bank/optimized/mib-dark.png"
+    },
+    "mono": {
+      "original": "site/bank/mono.jpg",
+      "light": "site/bank/optimized/mono-light.png",
+      "dark": "site/bank/optimized/mono-light.png"
+    },
+    "mtb": {
+      "original": "site/bank/mtb.png",
+      "light": "site/bank/optimized/mtb-light.png",
+      "dark": "site/bank/optimized/mtb-light.png"
+    },
+    "nexent": {
+      "original": "site/bank/nexent.png"
+    },
+    "oksi": {
+      "original": "site/bank/oksi.png",
+      "light": "site/bank/optimized/oksi-light.png",
+      "dark": "site/bank/optimized/oksi-dark.png"
+    },
+    "oschad": {
+      "original": "site/bank/oschad.png",
+      "light": "site/bank/optimized/oschad-light.png",
+      "dark": "site/bank/optimized/oschad-light.png"
+    },
+    "otp": {
+      "original": "site/bank/otp.png",
+      "light": "site/bank/optimized/otp-light.png",
+      "dark": "site/bank/optimized/otp-dark.png"
+    },
+    "pinbank": {
+      "original": "site/bank/pinbank.png",
+      "light": "site/bank/optimized/pinbank-light.png",
+      "dark": "site/bank/optimized/pinbank-dark.png"
+    },
+    "piraeus": {
+      "original": "site/bank/piraeus.png",
+      "light": "site/bank/optimized/piraeus-light.png",
+      "dark": "site/bank/optimized/piraeus-light.png"
+    },
+    "pivdenny": {
+      "original": "site/bank/pivdenny.png",
+      "light": "site/bank/optimized/pivdenny-light.png",
+      "dark": "site/bank/optimized/pivdenny-dark.png"
+    },
+    "polikom": {
+      "original": "site/bank/polikom.png",
+      "light": "site/bank/optimized/polikom-light.png",
+      "dark": "site/bank/optimized/polikom-dark.png"
+    },
+    "poltava": {
+      "original": "site/bank/poltava.png",
+      "light": "site/bank/optimized/poltava-light.png",
+      "dark": "site/bank/optimized/poltava-dark.png"
+    },
+    "pravex": {
+      "original": "site/bank/pravex.png",
+      "light": "site/bank/optimized/pravex-light.png",
+      "dark": "site/bank/optimized/pravex-light.png"
+    },
+    "privat": {
+      "original": "site/bank/privat.png",
+      "light": "site/bank/optimized/privat-light.png",
+      "dark": "site/bank/optimized/privat-light.png"
+    },
+    "procredit": {
+      "original": "site/bank/procredit.png",
+      "light": "site/bank/optimized/procredit-light.png",
+      "dark": "site/bank/optimized/procredit-light.png"
+    },
+    "pumb": {
+      "original": "site/bank/pumb.png",
+      "light": "site/bank/optimized/pumb-light.png",
+      "dark": "site/bank/optimized/pumb-light.png"
+    },
+    "radabank": {
+      "original": "site/bank/radabank.png",
+      "light": "site/bank/optimized/radabank-light.png",
+      "dark": "site/bank/optimized/radabank-dark.png"
+    },
+    "raif": {
+      "original": "site/bank/raif.png",
+      "light": "site/bank/optimized/raif-light.png",
+      "dark": "site/bank/optimized/raif-light.png"
+    },
+    "seb": {
+      "original": "site/bank/seb.png"
+    },
+    "sense": {
+      "original": "site/bank/sense.jpg",
+      "light": "site/bank/optimized/sense-light.png",
+      "dark": "site/bank/optimized/sense-light.png"
+    },
+    "sky": {
+      "original": "site/bank/sky.png",
+      "light": "site/bank/optimized/sky-light.png",
+      "dark": "site/bank/optimized/sky-light.png"
+    },
+    "tas": {
+      "original": "site/bank/tas.png",
+      "light": "site/bank/optimized/tas-light.png",
+      "dark": "site/bank/optimized/tas-light.png"
+    },
+    "trust-capital": {
+      "original": "site/bank/trust-capital.png",
+      "light": "site/bank/optimized/trust-capital-light.png",
+      "dark": "site/bank/optimized/trust-capital-dark.png"
+    },
+    "ubrr": {
+      "original": "site/bank/ubrr.png"
+    },
+    "ukrcapital": {
+      "original": "site/bank/ukrcapital.png",
+      "light": "site/bank/optimized/ukrcapital-light.png",
+      "dark": "site/bank/optimized/ukrcapital-light.png"
+    },
+    "ukrexim": {
+      "original": "site/bank/ukrexim.png",
+      "light": "site/bank/optimized/ukrexim-light.png",
+      "dark": "site/bank/optimized/ukrexim-dark.png"
+    },
+    "ukrgas": {
+      "original": "site/bank/ukrgas.png",
+      "light": "site/bank/optimized/ukrgas-light.png",
+      "dark": "site/bank/optimized/ukrgas-dark.png"
+    },
+    "ukrsib": {
+      "original": "site/bank/ukrsib.png",
+      "light": "site/bank/optimized/ukrsib-light.png",
+      "dark": "site/bank/optimized/ukrsib-dark.png"
+    },
+    "unex": {
+      "original": "site/bank/unex.png",
+      "light": "site/bank/optimized/unex-light.png",
+      "dark": "site/bank/optimized/unex-light.png"
+    },
+    "universal": {
+      "original": "site/bank/universal.png",
+      "light": "site/bank/optimized/universal-light.png",
+      "dark": "site/bank/optimized/universal-light.png"
+    },
+    "ute": {
+      "original": "site/bank/ute.png"
+    },
+    "vostok": {
+      "original": "site/bank/vostok.png",
+      "light": "site/bank/optimized/vostok-light.png",
+      "dark": "site/bank/optimized/vostok-dark.png"
+    }
+  },
+  "crypto": {
+    "ADA": "site/crypto-logos/small-ADA.webp",
+    "APT": "site/crypto-logos/small-APT.webp",
+    "ARB": "site/crypto-logos/small-ARB.webp",
+    "AVAX": "site/crypto-logos/small-AVAX.webp",
+    "BNB": "site/crypto-logos/small-BNB.webp",
+    "BTC": "site/crypto-logos/small-BTC.webp",
+    "DAI": "site/crypto-logos/small-DAI.webp",
+    "DOGE": "site/crypto-logos/original-DOGE.svg",
+    "DOT": "site/crypto-logos/small-DOT.webp",
+    "ETH": "site/crypto-logos/small-ETH.webp",
+    "GRAM": "site/crypto-logos/small-GRAM.webp",
+    "LINK": "site/crypto-logos/small-LINK.webp",
+    "LTC": "site/crypto-logos/small-LTC.webp",
+    "NEAR": "site/crypto-logos/small-NEAR.webp",
+    "OP": "site/crypto-logos/small-OP.webp",
+    "SOL": "site/crypto-logos/small-SOL.webp",
+    "SUI": "site/crypto-logos/small-SUI.webp",
+    "TRX": "site/crypto-logos/small-TRX.webp",
+    "UNI": "site/crypto-logos/small-UNI.webp",
+    "USDC": "site/crypto-logos/small-USDC.webp",
+    "USDT": "site/crypto-logos/small-USDT.webp",
+    "WBTC": "site/crypto-logos/small-WBTC.webp",
+    "XLM": "site/crypto-logos/original-XLM.svg",
+    "XRP": "site/crypto-logos/original-XRP.svg"
+  },
+  "stocks": {
+    "AAPL": "site/stock-logos/AAPL.svg",
+    "ADBE": "site/stock-logos/ADBE.ico",
+    "AMD": "site/stock-logos/builtin-AMD.svg",
+    "AMZN": "site/stock-logos/AMZN.svg",
+    "ASML": "site/stock-logos/ASML.ico",
+    "AST.WA": "site/stock-logos/small-AST.WA.webp",
+    "AVGO": "site/stock-logos/AVGO.png",
+    "BAC": "site/stock-logos/small-BAC.webp",
+    "CAT": "site/stock-logos/small-CAT.webp",
+    "CRM": "site/stock-logos/builtin-CRM.svg",
+    "CSCO": "site/stock-logos/builtin-CSCO.svg",
+    "CVX": "site/stock-logos/CVX.png",
+    "DIS": "site/stock-logos/small-DIS.webp",
+    "FXPO.L": "site/stock-logos/small-FXPO.L.webp",
+    "GOOGL": "site/stock-logos/GOOGL.svg",
+    "IBM": "site/stock-logos/IBM.png",
+    "IMC.WA": "site/stock-logos/IMC.WA.webp",
+    "INTC": "site/stock-logos/INTC.png",
+    "JNJ": "site/stock-logos/JNJ.png",
+    "JPM": "site/stock-logos/small-JPM.webp",
+    "KER.WA": "site/stock-logos/small-KER.WA.webp",
+    "KO": "site/stock-logos/builtin-KO.svg",
+    "KSG.WA": "site/stock-logos/small-KSG.WA.webp",
+    "KYIV": "site/stock-logos/KYIV.svg",
+    "LLY": "site/stock-logos/LLY.ico",
+    "MA": "site/stock-logos/MA.png",
+    "MCD": "site/stock-logos/small-MCD.webp",
+    "META": "site/stock-logos/META.webp",
+    "MHPC.L": "site/stock-logos/small-MHPC.L.webp",
+    "MSFT": "site/stock-logos/MSFT.ico",
+    "MU": "site/stock-logos/MU.png",
+    "NFLX": "site/stock-logos/NFLX.png",
+    "NVDA": "site/stock-logos/NVDA-color.svg",
+    "NVO": "site/stock-logos/NVO.png",
+    "ORCL": "site/stock-logos/ORCL.ico",
+    "PEP": "site/stock-logos/PEP.png",
+    "PLTR": "site/stock-logos/PLTR.ico",
+    "QCOM": "site/stock-logos/QCOM.png",
+    "RACE": "site/stock-logos/RACE.png",
+    "SAP": "site/stock-logos/builtin-SAP.svg",
+    "SHEL": "site/stock-logos/SHEL.png",
+    "SONY": "site/stock-logos/SONY.png",
+    "TSLA": "site/stock-logos/TSLA-color.svg",
+    "TSM": "site/stock-logos/small-TSM.webp",
+    "UBER": "site/stock-logos/UBER.png",
+    "V": "site/stock-logos/V.png",
+    "WMT": "site/stock-logos/WMT.png",
+    "XOM": "site/stock-logos/XOM.png",
+    "BRK-B": "site/stock-logos/BRK-B.svg",
+    "COST": "site/stock-logos/COST.svg"
+  },
+  "platforms": {
+    "binance": "site/crypto-stocks/binance.svg",
+    "bybit": "site/crypto-stocks/bybit.svg",
+    "ibkr": "site/crypto-stocks/ibkr.svg",
+    "investing": "site/crypto-stocks/investing.svg",
+    "kraken": "site/crypto-stocks/kraken.svg",
+    "trading212": "site/crypto-stocks/trading212.svg",
+    "whitebit": "site/crypto-stocks/whitebit.svg"
+  },
+  "svg": {
+    "accent": "svg/accent.svg",
+    "accessibility": "svg/accessibility.svg",
+    "analytics": "svg/analytics.svg",
+    "archive": "svg/archive.svg",
+    "arrow-right": "svg/arrow-right.svg",
+    "arrow-up-right": "svg/arrow-up-right.svg",
+    "asset-search": "svg/asset-search.svg",
+    "assets": "svg/assets.svg",
+    "automation": "svg/automation.svg",
+    "background": "svg/background.svg",
+    "bank-building": "svg/bank-building.svg",
+    "bank-calculator": "svg/bank-calculator.svg",
+    "bank-columns": "svg/bank-columns.svg",
+    "bank-outline": "svg/bank-outline.svg",
+    "banks": "svg/banks.svg",
+    "bitcoin": "svg/bitcoin.svg",
+    "briefcase": "svg/briefcase.svg",
+    "buy": "svg/buy.svg",
+    "cache": "svg/cache.svg",
+    "calculator-small": "svg/calculator-small.svg",
+    "calculator": "svg/calculator.svg",
+    "card": "svg/card.svg",
+    "chart-line": "svg/chart-line.svg",
+    "chart": "svg/chart.svg",
+    "check": "svg/check.svg",
+    "chevron-down": "svg/chevron-down.svg",
+    "chevron-left": "svg/chevron-left.svg",
+    "chevron-right": "svg/chevron-right.svg",
+    "chrome": "svg/chrome.svg",
+    "cities": "svg/cities.svg",
+    "clear-cache": "svg/clear-cache.svg",
+    "close": "svg/close.svg",
+    "cloud": "svg/cloud.svg",
+    "code-slash": "svg/code-slash.svg",
+    "code": "svg/code.svg",
+    "coinbase": "svg/coinbase.svg",
+    "coingecko": "svg/coingecko.svg",
+    "coins": "svg/coins.svg",
+    "compare": "svg/compare.svg",
+    "convert": "svg/convert.svg",
+    "converter": "svg/converter.svg",
+    "copied": "svg/copied.svg",
+    "copy-small": "svg/copy-small.svg",
+    "copy": "svg/copy.svg",
+    "crypto": "svg/crypto.svg",
+    "data": "svg/data.svg",
+    "database": "svg/database.svg",
+    "desktop-add": "svg/desktop-add.svg",
+    "desktop": "svg/desktop.svg",
+    "developer": "svg/developer.svg",
+    "discord": "svg/discord.svg",
+    "document": "svg/document.svg",
+    "dollar-line": "svg/dollar-line.svg",
+    "dollar": "svg/dollar.svg",
+    "donate": "svg/donate.svg",
+    "donatello": "svg/donatello.svg",
+    "download": "svg/download.svg",
+    "edge": "svg/edge.svg",
+    "equal": "svg/equal.svg",
+    "euro": "svg/euro.svg",
+    "exchange": "svg/exchange.svg",
+    "expand": "svg/expand.svg",
+    "extension": "svg/extension.svg",
+    "external-link": "svg/external-link.svg",
+    "fee": "svg/fee.svg",
+    "feedback": "svg/feedback.svg",
+    "firefox": "svg/firefox.svg",
+    "fop": "svg/fop.svg",
+    "franc": "svg/franc.svg",
+    "github-mark": "svg/github-mark.svg",
+    "github-outline": "svg/github-outline.svg",
+    "github": "svg/github.svg",
+    "globe": "svg/globe.svg",
+    "graphics": "svg/graphics.svg",
+    "grid": "svg/grid.svg",
+    "history": "svg/history.svg",
+    "home-rounded": "svg/home-rounded.svg",
+    "home": "svg/home.svg",
+    "hryvnia": "svg/hryvnia.svg",
+    "info-circle": "svg/info-circle.svg",
+    "info": "svg/info.svg",
+    "institution": "svg/institution.svg",
+    "javascript": "svg/javascript.svg",
+    "kick": "svg/kick.svg",
+    "language": "svg/language.svg",
+    "lira": "svg/lira.svg",
+    "lock-square": "svg/lock-square.svg",
+    "lock": "svg/lock.svg",
+    "market-chart": "svg/market-chart.svg",
+    "menu": "svg/menu.svg",
+    "open-data": "svg/open-data.svg",
+    "open-link": "svg/open-link.svg",
+    "palette": "svg/palette.svg",
+    "pause": "svg/pause.svg",
+    "play": "svg/play.svg",
+    "pound": "svg/pound.svg",
+    "privacy": "svg/privacy.svg",
+    "private": "svg/private.svg",
+    "project-link": "svg/project-link.svg",
+    "pulse": "svg/pulse.svg",
+    "pwa": "svg/pwa.svg",
+    "qr-simple": "svg/qr-simple.svg",
+    "qr": "svg/qr.svg",
+    "rates": "svg/rates.svg",
+    "refresh": "svg/refresh.svg",
+    "reset": "svg/reset.svg",
+    "restore": "svg/restore.svg",
+    "rupee": "svg/rupee.svg",
+    "salary-card": "svg/salary-card.svg",
+    "salary": "svg/salary.svg",
+    "scales": "svg/scales.svg",
+    "search-small": "svg/search-small.svg",
+    "search": "svg/search.svg",
+    "sell": "svg/sell.svg",
+    "send": "svg/send.svg",
+    "server": "svg/server.svg",
+    "settings-outline": "svg/settings-outline.svg",
+    "settings": "svg/settings.svg",
+    "shield-plus": "svg/shield-plus.svg",
+    "sick-leave": "svg/sick-leave.svg",
+    "soundcloud": "svg/soundcloud.svg",
+    "spread": "svg/spread.svg",
+    "status": "svg/status.svg",
+    "steam": "svg/steam.svg",
+    "stocks-chart": "svg/stocks-chart.svg",
+    "stocks": "svg/stocks.svg",
+    "support": "svg/support.svg",
+    "swap": "svg/swap.svg",
+    "tax": "svg/tax.svg",
+    "telegram-line": "svg/telegram-line.svg",
+    "telegram": "svg/telegram.svg",
+    "text": "svg/text.svg",
+    "theme": "svg/theme.svg",
+    "tiktok": "svg/tiktok.svg",
+    "tools": "svg/tools.svg",
+    "trash": "svg/trash.svg",
+    "twitch": "svg/twitch.svg",
+    "unavailable": "svg/unavailable.svg",
+    "upload": "svg/upload.svg",
+    "uptime": "svg/uptime.svg",
+    "user": "svg/user.svg",
+    "vacation": "svg/vacation.svg",
+    "verified": "svg/verified.svg",
+    "web-solid": "svg/web-solid.svg",
+    "web": "svg/web.svg",
+    "widgets": "svg/widgets.svg",
+    "won": "svg/won.svg",
+    "yahoo-finance": "svg/yahoo-finance.svg",
+    "yen": "svg/yen.svg",
+    "youtube": "svg/youtube.svg",
+    "zloty": "svg/zloty.svg"
+  }
+}
